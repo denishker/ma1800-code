@@ -1,7 +1,7 @@
 # Project Title: SACRED // CONSUMED
 
 # Website
-- Local entry point: index.html (unzip the project folder and open index.html in a web browser; add your GitHub Pages link here once published).
+- https://denishker.github.io/ma1800-code/2704408_MA1800-Web-Art-Project
 
 # Project Description
 For my web art website, I am contrasting an active place of worship (olov.html) with a former church space that has been converted into a commercial food hall (mayfair.html). Rather than presenting information in a clean or conventional layout, the site uses a dark #090909 background, a blurred splitscreen entry (index.html), raw codelike text and timed CSS reveals to shape how the viewer experiences both spaces.
